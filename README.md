@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="./banner.jpg" alt="Dinh Hoang Kha Profile Banner" width="100%" />
-</div>
-
 # Dinh Hoang Kha
 
 **Fullstack Software Engineer | Node.js, TypeScript, Next.js**
