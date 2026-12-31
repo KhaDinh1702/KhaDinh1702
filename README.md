@@ -45,18 +45,6 @@ Final-year Software Engineering student at FPT University (Ho Chi Minh City, Vie
 
 ---
 
-## Experience & Education
-
-- **Securities & Machine Learning Research Intern** — FPT University STEM in Highschool Project *(09/2025 - 12/2025)*
-  - Collected financial market datasets, trained Machine Learning and Deep Learning forecasting models, and benchmarked performance against published academic baselines.
-- **Bachelor of Software Engineering** — FPT University, Ho Chi Minh City *(Final-Year Student)*
-  - Capstone Thesis: HC-Robot — Cloud & IoT Smart Service Robot Management Platform.
-- **Credentials & English**
-  - **IELTS 7.0**
-  - Specializations in Software Development Lifecycle (University of Minnesota), Computer Communications (University of Colorado), Programming in Java (UC San Diego), and UX Research & Design (University of Michigan).
-
----
-
 ## GitHub Activity
 
 <div align="center">
