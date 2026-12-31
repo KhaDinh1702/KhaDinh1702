@@ -6,18 +6,12 @@
 
 **Fullstack Software Engineer | Node.js, TypeScript, Next.js**
 
-Final-year Software Engineering student at FPT University (Ho Chi Minh City, Vietnam), focused on backend architecture, scalable web applications, and real-time Cloud/IoT systems. Open to Fullstack and Backend Software Engineer opportunities.
+Software Engineer based in Ho Chi Minh City, Vietnam, focused on backend architecture, scalable web applications, and real-time Cloud/IoT systems. Open to Fullstack and Backend Software Engineer opportunities.
 
 <p align="left">
-  <a href="mailto:dinhhoangkha107@gmail.com">
-    <img src="https://img.shields.io/badge/Email-dinhhoangkha107%40gmail.com-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/dinhhoangkha">
-    <img src="https://img.shields.io/badge/LinkedIn-dinhhoangkha-111111?style=flat-square" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/KhaDinh1702/portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-Source-111111?style=flat-square&logo=github&logoColor=white" alt="Portfolio Repository" />
-  </a>
+  <a href="mailto:dinhhoangkha107@gmail.com"><img src="https://img.shields.io/badge/Email-dinhhoangkha107%40gmail.com-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/dinhhoangkha"><img src="https://img.shields.io/badge/LinkedIn-dinhhoangkha-111111?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://github.com/KhaDinh1702/portfolio"><img src="https://img.shields.io/badge/Portfolio-Source-111111?style=flat-square&logo=github&logoColor=white" alt="Portfolio Repository" /></a>
 </p>
 
 ---
@@ -26,7 +20,7 @@ Final-year Software Engineering student at FPT University (Ho Chi Minh City, Vie
 
 | Project | Overview & Engineering Highlights | Tech Stack |
 | :--- | :--- | :--- |
-| **[HC-Robot](https://github.com/KhaDinh1702/HCROBOT)**<br /><sub>FPT Capstone Project</sub> | Distributed smart service robot platform connecting a NestJS Hub Server, Next.js control dashboard, and Raspberry Pi 5 controller with low-latency real-time Socket.io communication. | `NestJS` `Next.js` `Node.js` `Socket.io` `MongoDB` |
+| **[HC-Robot](https://github.com/HC-Robot-Smart-Concierge/HCROBOT)**<br /><sub>AI & Robotics Platform</sub> | Intelligent hotel concierge robot system combining a FastAPI async backend, AI voice & RAG knowledge base, real-time Socket.IO/WebRTC video escalation, React/Flutter consoles, and ROS 2 navigation on Raspberry Pi 5. | `FastAPI` `Python` `React` `ROS 2` `PostgreSQL` `ChromaDB` `Socket.IO` `WebRTC` |
 | **[Questly](https://questly.pages.dev)**<br /><sub>Live Demo · Offline-First PWA</sub> | Gamified study platform with RPG quests, guild systems, armory progression, and offline-first multi-device support powered by Service Workers. | `Next.js` `TypeScript` `PWA` `Node.js` `Cloudflare Pages` |
 | **[WAVE](https://wave-wash.vercel.app)**<br /><sub>Live Demo · Booking Platform</sub> | Fullstack on-demand auto-care and car wash booking platform with real-time scheduling, loyalty tiers, vehicle management, and interactive before/after comparisons. | `Next.js` `TypeScript` `Node.js` `Tailwind CSS` `Vercel` |
 | **[TaskBarMusicPlayer](https://github.com/KhaDinh1702/TaskBarMusicPlayer)**<br /><sub>Desktop Application</sub> | Minimalist desktop audio player with multi-source stream resolution (SoundCloud, YouTube, Spotify) and a frameless translucent taskbar floating widget. | `Electron` `TypeScript` `Preact` `Vite` `Vitest` |
@@ -38,7 +32,7 @@ Final-year Software Engineering student at FPT University (Ho Chi Minh City, Vie
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-111111?style=flat-square&logo=dart&logoColor=white) |
-| **Backend & Real-Time** | ![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-111111?style=flat-square&logo=nestjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-111111?style=flat-square&logo=express&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-111111?style=flat-square&logo=socketdotio&logoColor=white) |
+| **Backend & Real-Time** | ![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-111111?style=flat-square&logo=nestjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-111111?style=flat-square&logo=express&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-111111?style=flat-square&logo=socketdotio&logoColor=white) ![WebRTC](https://img.shields.io/badge/WebRTC-111111?style=flat-square&logo=webrtc&logoColor=white) |
 | **Frontend & Mobile** | ![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111111?style=flat-square&logo=tailwindcss&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-111111?style=flat-square&logo=flutter&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-111111?style=flat-square&logo=electron&logoColor=white) |
 | **Database & Caching** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-111111?style=flat-square&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-111111?style=flat-square&logo=prisma&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-111111?style=flat-square&logo=redis&logoColor=white) |
 | **DevOps & Tools** | ![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111111?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-111111?style=flat-square&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-111111?style=flat-square&logo=cloudflare&logoColor=white) |
