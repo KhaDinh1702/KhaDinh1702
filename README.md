@@ -6,7 +6,7 @@ Software Engineer based in Ho Chi Minh City, Vietnam, focused on backend archite
 
 <p align="left">
   <a href="mailto:dinhhoangkha107@gmail.com"><img src="https://img.shields.io/badge/Email-dinhhoangkha107%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-  <a href="https://linkedin.com/in/dinhhoangkha"><img src="https://img.shields.io/badge/LinkedIn-dinhhoangkha-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/kha-dinh-b606762ab/"><img src="https://img.shields.io/badge/LinkedIn-Kha_Dinh-0A66C2?style=flat-square" alt="LinkedIn" /></a>
   <a href="https://github.com/KhaDinh1702/portfolio"><img src="https://img.shields.io/badge/Portfolio-Source-161B22?style=flat-square&logo=github&logoColor=white" alt="Portfolio Repository" /></a>
 </p>
 
